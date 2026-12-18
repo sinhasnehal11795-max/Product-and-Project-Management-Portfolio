@@ -1,6 +1,6 @@
 # Product & Project Management Portfolio
 
-19 end-to-end case studies written during my Executive Post Graduate Certification in Product Management (IIM Ranchi, 2026), covering consumer apps, enterprise SaaS and large infrastructure projects across 10+ domains.
+26 end-to-end case studies written during my Executive Post Graduate Certification in Product Management (IIM Ranchi, 2026): 16 product management reports and 10 project management reports, covering consumer apps, enterprise SaaS, GovTech, climate tech and large infrastructure projects across 10+ domains.
 
 ## Product Management — *Lead the Product: From Vision to Launch*
 
@@ -17,6 +17,13 @@ Each report takes one product from market discovery and personas through design 
 | [CareLink CRM](product-management/CareLink_CRM_Healthcare_Providers_Report.pdf) | Salesforce-integrated CRM for healthcare providers | HealthTech / Enterprise |
 | [ResumeForge AI](product-management/ResumeForge_AI_Smart_Resume_Builder_Report.pdf) | AI-based smart resume builder | Career tech / AI |
 | [OrbitWork](product-management/OrbitWork_Remote_Work_OS_Report.pdf) | Remote work operating system for enterprises | Enterprise SaaS |
+| [CareHome](product-management/CareHome_Chronic_Illness_Monitoring_Report.pdf) | Home-based chronic illness monitoring and care coordination | HealthTech |
+| [CivicPulse](product-management/CivicPulse_Citizen_Feedback_Dashboard_Report.pdf) | Citizen feedback dashboard for municipal services | GovTech |
+| [Pathwise](product-management/Pathwise_Learning_Companion_Report.pdf) | Learning companion with personalised skill journeys | EdTech |
+| [PivotPath](product-management/PivotPath_Career_Transition_Platform_Report.pdf) | Career transition platform for mid-career professionals | Career tech |
+| [Verdant](product-management/Verdant_Ethical_Fashion_Ecommerce_Report.pdf) | Ethical and sustainable fashion marketplace | E-commerce / Sustainability |
+| [CarbonLedger](product-management/CarbonLedger_Enterprise_Carbon_Tracker_Report.pdf) | Enterprise carbon accounting and ESG reporting | Climate tech / ESG SaaS |
+| [GramPay](product-management/GramPay_Mobile_PoS_Rural_Retailers_Report.pdf) | Mobile point-of-sale and payments for rural retailers | Fintech / Rural commerce |
 
 ## Project Management — full lifecycle simulations
 
